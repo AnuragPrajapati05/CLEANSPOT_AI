@@ -31,3 +31,6 @@ backend/.env
 tmp/
 tmp_uploads/
 *.tmp
+
+# Nested external repo
+Camera-Based-Community-Watch-for-Illegal-Dumping-Yolo-v5-OpenCV-Computer-Vision-/
